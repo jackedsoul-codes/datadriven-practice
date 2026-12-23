@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jackedsoul), committed her
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-10 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-08 |
-| [The Hourly Bucket](./practice/python/the-hourly-bucket) | Python | Medium | 2026-11-08 |
+| [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-11-08 |
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-07 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-06 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-11-04 |
