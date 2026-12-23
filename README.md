@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jackedsoul), committed her
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-11-04 |
 | [Kings of the Calendar](./practice/sql/kings-of-the-calendar) | SQL | Hard | 2026-11-03 |
 | [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-11-03 |
-| [The Lazy Unpacker](./practice/python/the-lazy-unpacker) | Python | Medium | 2026-11-03 |
+| [Under All That Wrapping](./practice/python/under-all-that-wrapping) | Python | Medium | 2026-11-03 |
 | [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-11-03 |
 | [Kindred Carts](./practice/sql/kindred-carts) | SQL | Medium | 2026-11-03 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-11-03 |
