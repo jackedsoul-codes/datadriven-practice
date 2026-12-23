@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jackedsoul), committed her
 | [Median Failure Rate by Table](./practice/sql/median-failure-rate-by-table) | SQL | Hard | 2026-11-15 |
 | [The Window Cleaner](./practice/python/the-window-cleaner) | Python | Medium | 2026-11-12 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-11-12 |
-| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-12 |
+| [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-12 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-10 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-11-08 |
