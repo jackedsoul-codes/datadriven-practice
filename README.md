@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jackedsoul), committed her
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-23 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-19 |
 | [The Zigzag Encoder](./practice/python/the-zigzag-encoder) | Python | Medium | 2026-11-16 |
-| [Median Failure Rate by Table](./practice/sql/median-failure-rate-by-table) | SQL | Hard | 2026-11-15 |
+| [Dirty Tables](./practice/sql/dirty-tables) | SQL | Hard | 2026-11-15 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-11-12 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-11-12 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-12 |
