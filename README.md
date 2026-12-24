@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jackedsoul), committed her
 |---|---|---|---|
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-23 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-19 |
-| [The Zigzag Encoder](./practice/python/the-zigzag-encoder) | Python | Medium | 2026-11-16 |
+| [Lost Between the Lines](./practice/python/lost-between-the-lines) | Python | Medium | 2026-11-16 |
 | [Dirty Tables](./practice/sql/dirty-tables) | SQL | Hard | 2026-11-15 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-11-12 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-11-12 |
